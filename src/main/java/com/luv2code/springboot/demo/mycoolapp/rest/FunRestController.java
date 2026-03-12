@@ -6,6 +6,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class FunRestController {
 	//expose "/ " that return "Hello World"	
+	//this is really fucked up with Git
 	@GetMapping("/")
 	public String sayHello(){
 		return "Hello World";
